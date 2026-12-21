@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Dernier Refuge">
+<meta name="theme-color" content="#1c2414">
+<title>Dernier Refuge</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+
+<div id="hud">
+  <div class="bars">
+    <div class="bar" id="bar-hp"><span class="ic">❤️</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+    <div class="bar" id="bar-faim"><span class="ic">🍖</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+    <div class="bar" id="bar-soif"><span class="ic">💧</span><div class="track"><div class="fill"></div></div><span class="val"></span></div>
+  </div>
+  <div class="center"><div id="zone-name"></div><div id="clock"></div></div>
+  <div class="buttons">
+    <button id="btn-bag" class="hbtn" aria-label="Sac">🎒</button>
+    <button id="btn-craft" class="hbtn" aria-label="Fabriquer">🔨</button>
+    <button id="btn-build" class="hbtn base-only" aria-label="Construire">🏗️</button>
+    <button id="btn-map" class="hbtn base-only" aria-label="Carte">🗺️</button>
+    <button id="btn-menu" class="hbtn" aria-label="Menu">⚙️</button>
+  </div>
+</div>
+
+<div id="joy-zone"><div id="joy-base"><div id="joy-knob"></div></div></div>
+<div id="controls">
+  <button id="weapon-btn" aria-label="Changer d'arme"><span class="icon">✊</span><span class="ammo"></span><span class="durwrap"><span class="dur"></span></span></button>
+  <button id="action"><span class="label">Frapper</span></button>
+</div>
+
+<div id="buildbar"><span class="what"></span><button class="done btn primary">Terminer</button></div>
+<div id="toasts"></div>
+<div id="banner"></div>
+<div id="hurt"></div>
+<div id="cine"><div class="bars-top"></div><div class="cine-text"></div><button class="skip btn">Passer ⏭</button><div class="bars-bottom"></div></div>
+<div id="panel"></div>
+<div id="rotate">Tourne ton téléphone en mode paysage pour mieux jouer 📱↻<button class="btn" onclick="this.parentNode.remove()">Jouer quand même</button></div>
+
+<script src="vendor/phaser.min.js"></script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
